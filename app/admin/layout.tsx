@@ -43,11 +43,11 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
 
   const menuItems = [
     { href: "/admin/dashboard", label: "Dashboard", icon: <DashboardOutlined /> },
-    { href: "/admin/stats", label: "Statistiques", icon: <BarChartOutlined /> },
-    { href: "/admin/slots", label: "Créneaux", icon: <ClockCircleOutlined /> },
-    { href: "/admin/pricing", label: "Tarifs", icon: <DollarOutlined /> },
-    { href: "/admin/promotion-codes", label: "Codes promo", icon: <GiftOutlined /> },
-    { href: "/admin/bank-info", label: "Infos bancaires", icon: <BankOutlined /> },
+    { href: "/admin/stats", label: "Statistics", icon: <BarChartOutlined /> },
+    { href: "/admin/slots", label: "Time Slots", icon: <ClockCircleOutlined /> },
+    { href: "/admin/pricing", label: "Pricing", icon: <DollarOutlined /> },
+    { href: "/admin/promotion-codes", label: "Promo Codes", icon: <GiftOutlined /> },
+    { href: "/admin/bank-info", label: "Bank Info", icon: <BankOutlined /> },
     { href: "/admin/change-password", label: "Change Password", icon: <SafetyOutlined /> },
   ];
 
@@ -101,7 +101,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
             className="w-full flex items-center gap-3 px-4 py-3 rounded-lg text-gray-700 hover:bg-gray-100 transition-colors"
           >
             <LogoutOutlined className="text-lg" />
-            <span className="font-medium">Déconnexion</span>
+            <span className="font-medium">Logout</span>
           </button>
         </div>
       </aside>
